@@ -1,0 +1,5 @@
+{
+  "name": "Starlight Streams",
+  "description": "A professional, modern video sharing platform with AI-powered features like content moderation and title generation. Users can watch, upload, and interact with videos through comments, ratings, and live chat. Includes separate user and admin roles for content management.",
+  "requestFramePermissions": []
+}
